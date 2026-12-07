@@ -1,6 +1,6 @@
 {
   "season": 2027,
-  "retrievedAt": "2026-12-06T18:14:26.090Z",
+  "retrievedAt": "2026-12-07T23:16:17.492Z",
   "sources": {
     "season": "https://championships.pokemon.com/api/events.json",
     "tournamentIds": "https://rk9.gg/events/pokemon",
@@ -8,21 +8,6 @@
   },
   "note": "rk9 exposes no past-events view, so completed majors come from Limitless, which is only days behind and carries Masters player counts. Global and Grand Challenges are published by month only and belong to no rating zone.",
   "upcoming": [
-    {
-      "name": "Las Vegas Pokémon Regional Championships",
-      "date": "2026-12-04",
-      "endDate": "2026-12-06",
-      "displayDate": "Dec. 4–6",
-      "location": "Las Vegas, NV",
-      "zone": "NA",
-      "category": "regional",
-      "status": "upcoming",
-      "rk9": {
-        "GO": "LV003-WHP1DipNdW767i",
-        "TCG": "LV001-Wwe32kM2VwJ94M",
-        "VGC": "LV002-GAcR2TUERtuPPp"
-      }
-    },
     {
       "name": "Atlanta Pokémon Regional Championships",
       "date": "2027-01-15",
@@ -381,6 +366,14 @@
   ],
   "completed": [
     {
+      "name": "Regional Las Vegas, NV",
+      "date": "03 Dec 26",
+      "category": "regional",
+      "status": "completed",
+      "game": "VGC",
+      "attendance": 984
+    },
+    {
       "name": "Regional Stuttgart",
       "date": "28 Nov 26",
       "category": "regional",
@@ -429,20 +422,20 @@
       "attendance": 222
     },
     {
-      "name": "Regional Brisbane",
-      "date": "26 Sep 26",
-      "category": "regional",
-      "status": "completed",
-      "game": "VGC",
-      "attendance": 327
-    },
-    {
       "name": "Regional Frankfurt",
       "date": "26 Sep 26",
       "category": "regional",
       "status": "completed",
       "game": "VGC",
       "attendance": 1129
+    },
+    {
+      "name": "Regional Brisbane",
+      "date": "26 Sep 26",
+      "category": "regional",
+      "status": "completed",
+      "game": "VGC",
+      "attendance": 327
     },
     {
       "name": "Regional Baltimore, MD",
@@ -459,6 +452,14 @@
       "status": "completed",
       "game": "VGC",
       "attendance": 652
+    },
+    {
+      "name": "Regional Las Vegas, NV",
+      "date": "03 Dec 26",
+      "category": "regional",
+      "status": "completed",
+      "game": "TCG",
+      "attendance": 2876
     },
     {
       "name": "Regional Stuttgart",
@@ -509,20 +510,20 @@
       "attendance": 1074
     },
     {
-      "name": "Regional Brisbane",
-      "date": "26 Sep 26",
-      "category": "regional",
-      "status": "completed",
-      "game": "TCG",
-      "attendance": 817
-    },
-    {
       "name": "Regional Frankfurt",
       "date": "26 Sep 26",
       "category": "regional",
       "status": "completed",
       "game": "TCG",
       "attendance": 2793
+    },
+    {
+      "name": "Regional Brisbane",
+      "date": "26 Sep 26",
+      "category": "regional",
+      "status": "completed",
+      "game": "TCG",
+      "attendance": 817
     },
     {
       "name": "Regional Baltimore, MD",
