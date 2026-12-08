@@ -1,6 +1,6 @@
 {
   "season": 2027,
-  "retrievedAt": "2026-12-07T23:16:17.492Z",
+  "retrievedAt": "2026-12-08T21:33:51.728Z",
   "sources": {
     "season": "https://championships.pokemon.com/api/events.json",
     "tournamentIds": "https://rk9.gg/events/pokemon",
@@ -88,7 +88,11 @@
       "zone": "NA",
       "category": "regional",
       "status": "upcoming",
-      "rk9": {}
+      "rk9": {
+        "GO": "SE003-M2fqsjyN3dvNee",
+        "TCG": "SE001-6RhXOVgu8G1e6M",
+        "VGC": "SE002-fKiv93kkrqxcD7"
+      }
     },
     {
       "name": "Pokémon Europe International Championships",
