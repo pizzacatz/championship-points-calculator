@@ -356,7 +356,11 @@ await check('removing a logged result asks before discarding it', async () => {
 
 // --- BFL, persistence, chrome -------------------------------------------
 await check('a result shows its Best Finish Limit slot', async () => {
-  const logged = page.locator('.plan-row', { hasText: 'Baltimore' });
+  // The Regional won earlier is the first Regional row (rows sort by date, and a
+  // dated League Cup now sits above it). Naming it ('Baltimore') went stale when
+  // the daily catalog refresh changed which Regional sorts first.
+  const logged = page.locator('.plan-row', { hasText: 'Regional' }).first();
+  assert.equal(await logged.getByLabel('Placement').inputValue(), '1');
   assert.match(await logged.innerText(), /BFL \d\/5/);
 });
 
