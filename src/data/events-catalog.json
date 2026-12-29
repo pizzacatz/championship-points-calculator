@@ -1,6 +1,6 @@
 {
   "season": 2027,
-  "retrievedAt": "2026-12-28T20:18:40.490Z",
+  "retrievedAt": "2026-12-29T17:31:18.534Z",
   "sources": {
     "season": "https://championships.pokemon.com/api/events.json",
     "tournamentIds": "https://rk9.gg/events/pokemon",
@@ -114,7 +114,11 @@
       "zone": "NA",
       "category": "regional",
       "status": "upcoming",
-      "rk9": {}
+      "rk9": {
+        "GO": "SA003-TCdLVh4vkRt03O",
+        "TCG": "SA001-v9pXSc2GgpveLN",
+        "VGC": "SA002-SE3IfqTZNrsVh7"
+      }
     },
     {
       "name": "Johannesburg Pokémon Special Championships",
@@ -136,7 +140,11 @@
       "zone": "LA",
       "category": "regional",
       "status": "upcoming",
-      "rk9": {}
+      "rk9": {
+        "GO": "ST003-tvomNIWInbDpNS",
+        "TCG": "ST001-1Qbr32YQ1RRCBr",
+        "VGC": "ST002-vYwqSlddyo5IXF"
+      }
     },
     {
       "name": "Rio de Janeiro Pokémon Regional Championships",
