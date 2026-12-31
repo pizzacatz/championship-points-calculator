@@ -1,6 +1,6 @@
 {
   "season": 2027,
-  "retrievedAt": "2026-12-30T17:17:14.427Z",
+  "retrievedAt": "2026-12-31T17:29:54.234Z",
   "sources": {
     "season": "https://championships.pokemon.com/api/events.json",
     "tournamentIds": "https://rk9.gg/events/pokemon",
